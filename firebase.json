@@ -6,10 +6,16 @@
       "**/.*",
       "**/node_modules/**"
     ],
-    "rewrites": [
+    "redirects": [
       {
-        "source": "**",
-        "destination": "/index.html"
+        "source": "/",
+        "destination": "https://cohortedu.com/",
+        "type": 301
+      },
+      {
+        "source": "/:path*",
+        "destination": "https://cohortedu.com/:path",
+        "type": 301
       }
     ]
   }
