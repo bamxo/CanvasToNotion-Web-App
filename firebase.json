@@ -16,6 +16,11 @@
         "source": "/:path*",
         "destination": "https://cohortedu.com/:path",
         "type": 301
+      },
+      {
+        "regex": "^/(.+)$",
+        "destination": "https://cohortedu.com/:1",
+        "type": 301
       }
     ]
   }
